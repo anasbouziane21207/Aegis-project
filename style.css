@@ -1,0 +1,55 @@
+@import './styles/#colors.css';
+body{
+    background-color: #B9CDF2;
+}
+
+.navbar{
+    background-color: #0731FF;
+    padding: 10px;
+    display:flex;
+}
+
+.logo{ text-align: left;
+   
+
+}
+
+.login-button{
+    text-align: center;
+margin-right: 30%;
+}
+
+.search-button{
+    text-align: right;
+    margin-right: 30% ;: 
+}
+
+.burger-button{
+text-align: right;
+}
+
+h1{
+text-align: center;
+}
+
+h3{
+    text-align:left;
+margin-top: 40px;
+padding: 20px;
+}
+
+.buttons{
+   margin: 40px;
+ 
+}
+
+.social-links{
+    margin:110px;
+    
+
+}
+
+footer{
+    margin:20px;
+    text-align: center;
+}
